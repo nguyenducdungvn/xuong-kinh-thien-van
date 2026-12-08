@@ -13,7 +13,7 @@ Tài liệu này để chính bạn, hoặc Claude ở một cuộc trò chuyệ
   - giá chỉ để tham khảo, có ghi chú rõ;
   - tiếng Việt, xưng "mình – bạn"; vị trí mặc định Hà Nội nhưng đổi được;
   - bản quyền © Nguyễn Đức Dũng, nddzungx@gmail.com;
-  - phần Giới thiệu và mời cà phê giống HLV Sức Khỏe (VietQR BIDV 3210256468 NGUYEN DUC DUNG; PayPal ndd.phateco@gmail.com).
+  - phần Giới thiệu và mời cà phê giống HLV Sức Khỏe (VietQR SHB 0983041223 NGUYEN DUC DUNG; PayPal ndd.phateco@gmail.com).
 - **Ảnh Sao Thổ** người dùng gửi lúc đầu là ảnh mẫu, không phải tự chụp.
 - **Loại kính sẽ chế thật:** chưa chọn.
 

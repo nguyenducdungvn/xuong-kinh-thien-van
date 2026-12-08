@@ -96,7 +96,7 @@ Lưu ý: nên làm mục C **sau khi** mục B đã chạy, để các nút trê
 ### Những chỗ hay cần sửa (tìm bằng Ctrl+F trong `js/app.js`)
 | Muốn sửa | Tìm |
 |---|---|
-| Thông tin chuyển khoản, PayPal | trong `index.html`: `3210256468`, `ndd.phateco@gmail.com` |
+| Thông tin chuyển khoản, PayPal | trong `index.html`: `0983041223`, `ndd.phateco@gmail.com` |
 | Ảnh QR | thay tệp `img/qr_ung_ho.png` (giữ tên), rồi chạy build |
 | Bài học, câu hỏi trắc nghiệm | `const LS=` |
 | Giá linh kiện | `const T=` (quang học), `const MT=` (giá đỡ), `const EP=` (thị kính), `const EX=` (phụ kiện) |
