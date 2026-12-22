@@ -12,7 +12,7 @@ Không cần cài thêm thư viện nào (chỉ dùng Python 3 chuẩn).
 import base64, hashlib, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-FILES = ["./", "./index.html", "./js/app.js", "./js/install-guide.js", "./manifest.webmanifest", "./img/logo.svg", "./img/qr_ung_ho.png",
+FILES = ["./", "./index.html", "./js/app.js", "./js/install-guide.js", "./manifest.webmanifest", "./img/logo.svg",
          "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-512-maskable.png",
          "./icons/apple-touch-icon.png", "./icons/favicon-32.png"]
 
@@ -56,7 +56,6 @@ def make_single():
     html = html.replace('<script src="js/app.js"></script>', "<script>\n" + js.replace("</script", "<\\/script") + "\n</script>")
     html = html.replace('src="img/logo.svg"', 'src="' + data_uri("img/logo.svg", "image/svg+xml") + '"')
     html = html.replace('href="img/logo.svg"', 'href="' + data_uri("img/logo.svg", "image/svg+xml") + '"')
-    html = html.replace('src="img/qr_ung_ho.png"', 'src="' + data_uri("img/qr_ung_ho.png", "image/png") + '"')
     out = ROOT / "dist" / "xuong-kinh-thien-van-offline.html"
     out.parent.mkdir(exist_ok=True)
     out.write_text(html, encoding="utf-8")

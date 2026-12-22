@@ -387,8 +387,8 @@ $('#jxj').onclick=()=>saveFile('nhat-ky-quan-sat.json',JSON.stringify(JL),'#jxm'
 $('#jim').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const a=JSON.parse(r.result);if(!Array.isArray(a))throw 0;let n=0;a.forEach(x=>{if(x&&x.id&&x.dt&&x.tg){jPut({id:String(x.id),dt:String(x.dt),loc:String(x.loc||''),tg:String(x.tg),tx:String(x.tx||''),sc:String(x.sc||''),ep:String(x.ep||''),se:+x.se||3,tr:+x.tr||3,no:String(x.no||''),sk:typeof x.sk=='string'&&x.sk.startsWith('data:image/')?x.sk:''});n++}});$('#jxm').textContent='Đã nhập '+n+' mục.'}catch(x){$('#jxm').textContent='Tệp không đúng định dạng nhật ký (.json xuất từ ứng dụng này).'}};r.readAsText(f);e.target.value=''};
 jList();jInit()}
 
-// ===== v1.9: Giới thiệu, ủng hộ, chia sẻ; vị trí thiết bị =====
-const VERSION='1.9.1',APP_URL='https://thienvan.hlvsuckhoe.com/',REPO_URL='https://github.com/nddzungx/xuong-kinh-thien-van',EMAIL='nddzungx@gmail.com';
+// ===== v1.9: Giới thiệu, chia sẻ; vị trí thiết bị =====
+const VERSION='1.9.2',APP_URL='https://thienvan.hlvsuckhoe.com/',REPO_URL='https://github.com/nddzungx/xuong-kinh-thien-van',EMAIL='nddzungx@gmail.com';
 document.querySelectorAll('.ver').forEach(e=>e.textContent=VERSION);$('#abu').textContent=APP_URL;$('#abgh').href=REPO_URL;$('#abml').href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Góp ý Xưởng kính thiên văn v'+VERSION);
 document.addEventListener('click',e=>{const c=e.target.closest('[data-copy]');if(c)copyText(c.dataset.copy,'#'+(c.dataset.msg||'abm'))});
 $('#abcp').onclick=()=>copyText(APP_URL,'#abm2');

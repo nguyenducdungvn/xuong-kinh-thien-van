@@ -35,7 +35,6 @@ Chi tiết từng bước, cách cập nhật phiên bản và cách sửa trang
 | `index.html` | Khung trang, toàn bộ giao diện và CSS, 7 tab + trang Giới thiệu |
 | `js/app.js` | Toàn bộ logic: quang học, chi phí, bản vẽ, thiên văn, dự báo, bài học, nhật ký, giới thiệu |
 | `img/logo.svg`, `icons/` | Logo và biểu tượng cài đặt |
-| `img/qr_ung_ho.png` | Mã VietQR mời cà phê (dùng chung với HLV Sức Khỏe) |
 | `sw.js`, `manifest.webmanifest` | Chạy offline và cài như app (`sw.js` do `tools/build.py` tạo) |
 | `tools/build.py` | Tạo lại `sw.js` và bản một tệp `dist/xuong-kinh-thien-van-offline.html` |
 | `docs/` | Bàn giao, hướng dẫn cập nhật, danh sách tính năng chờ |
@@ -43,17 +42,16 @@ Chi tiết từng bước, cách cập nhật phiên bản và cách sửa trang
 ## Liên hệ – góp ý
 📧 **nddzungx@gmail.com** · Báo lỗi trên GitHub: https://github.com/nddzungx/xuong-kinh-thien-van/issues
 
-## Ủng hộ
-Nếu thấy hữu ích, bạn có thể mời người phát triển một ly cà phê trong mục **Giới thiệu** của ứng dụng:
-- Trong nước: VietQR – SHB · 0983041223 · NGUYEN DUC DUNG
-- Nước ngoài: PayPal – ndd.phateco@gmail.com
+## Chia sẻ
+Nếu thấy hữu ích, hãy gửi https://thienvan.hlvsuckhoe.com/ cho một người bạn quan tâm (nút Chia sẻ nằm trong mục **Giới thiệu** của ứng dụng).
 
 ## An toàn và miễn trừ trách nhiệm
 Nội dung mang tính giáo dục; vị trí, ngày giờ, kích thước và giá là ước tính. **Không bao giờ nhìn Mặt Trời** khi không có màng lọc đạt chuẩn ISO 12312-2 gắn chắc phía trước ống kính. Đeo đồ bảo hộ khi cắt gỗ, gia công kim loại, mài kính.
 
 ## Phiên bản
+- **1.9.2** (22/12/2026): bỏ phần mời cà phê và thông tin tài khoản, thay bằng lời mời chia sẻ ứng dụng cho một người bạn quan tâm.
 - **1.9.1** (22/11/2026): hướng dẫn cài lên điện thoại chi tiết (nút trong Giới thiệu và chân trang, mở thẳng bằng `thienvan.hlvsuckhoe.com/#cai-dat`); liên kết Tôi & Gia Đình. Tệp mới `js/install-guide.js` (đã thêm vào `tools/build.py`).
-- **1.9.0** (21/11/2026): đưa lên GitHub Pages, cài được và chạy offline; trang Giới thiệu, mời cà phê (VietQR, PayPal), chia sẻ, liên hệ, cách dùng nhanh; dùng vị trí thiết bị; liên kết với hlvsuckhoe.com.
+- **1.9.0** (21/11/2026): đưa lên GitHub Pages, cài được và chạy offline; trang Giới thiệu, chia sẻ, liên hệ, cách dùng nhanh; dùng vị trí thiết bị; liên kết với hlvsuckhoe.com.
 - **1.8** (03/11/2026): hướng dẫn chế tạo chi tiết cho cả ba loại kính, vật tư và nơi mua, so sánh 3 cấu hình, dự báo hiện tượng, nhật ký quan sát.
 - **1.7** (02/11/2026): sửa bảng chi phí trống, bố cục 6 bước, xáo trộn đáp án, Mặt Trăng chính xác hơn, quan sát theo ngày thật, đèn đỏ.
 - **1.0–1.6** (10/2026): nhà xưởng, giả lập quan sát, kiến thức nền, bản vẽ, quỹ đạo, mài gương, chỉnh quang, bản đồ vòm trời, 14 bài học.

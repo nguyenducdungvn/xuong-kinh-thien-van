@@ -25,4 +25,4 @@ Cập nhật: 21/11/2026, sau phiên bản 1.9.0. Mỗi phiên bản mới thêm
 
 ## Đã làm
 - v1.8: nhật ký quan sát, so sánh 3 cấu hình + vật tư, dự báo hiện tượng, hướng dẫn chi tiết 3 loại kính.
-- v1.9: GitHub Pages + PWA offline, Giới thiệu & mời cà phê, liên kết hlvsuckhoe.com.
+- v1.9: GitHub Pages + PWA offline, Giới thiệu & chia sẻ, liên kết hlvsuckhoe.com.
